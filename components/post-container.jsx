@@ -79,11 +79,11 @@ const PostContainer = ({username, image_src, profile_image, no_of_followers, pro
 export default PostContainer
 
 const style = StyleSheet.create ({
-        content: {
-            color: "white"
-        },
+    content: {
+        color: "white"
+    },
 
-        padding: {
-           paddingHorizontal: 12
-        }
-    })
+    padding: {
+        paddingHorizontal: 12
+    }
+})
