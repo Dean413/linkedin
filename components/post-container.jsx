@@ -26,7 +26,7 @@ const PostContainer = ({username, image_src, profile_image, no_of_followers, pro
                 <View>
                     <Text  numberOfLines={readMore ? undefined : 3} style={[style.content, style.padding]}>
                     {post_content}
-                    {!readMore && post_content?.length > 80 && "..."}
+                    
                     </Text>
                     {postContentLength > 80 && (
                         <Pressable style={style.padding} onPress={() => setReadMore(!readMore)}>
